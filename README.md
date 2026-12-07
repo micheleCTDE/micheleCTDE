@@ -12,7 +12,7 @@ I am a core developer and maintainer of the **[Trinity Desktop Environment (TDE)
 * Serves as the default desktop environment for distributions such as **Q4OS** and **Exe GNU/Linux**.
 
 #### Identity & Self-Hosted Repository Verification
-**TDE**'s primary Git and Forgejo hosting is self-hosted at **[mirror.git.trinitydesktop.org](https://mirror.git.trinitydesktop.org)**
+**TDE**'s primary Git and Forgejo hosting is self-hosted at **[mirror.git.trinitydesktop.org](https://mirror.git.trinitydesktop.org/gitea)**
 * **TDE Gitea/Forgejo Profile:** [@micheleC](https://mirror.git.trinitydesktop.org/gitea/micheleC)
 * **GitHub Profile:** [@micheleCTDE](https://github.com/micheleCTDE)
 * **Verification:** Both profiles are cross-linked in their respective bios and share the same verified Git commit email address.

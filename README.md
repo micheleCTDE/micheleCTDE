@@ -35,17 +35,23 @@ Contributor and co-admin of **[Uncrustify](https://github.com/uncrustify/uncrust
 
 ## Selected recent work
 
-From the [R14.1.7](https://wiki.trinitydesktop.org/Release_Notes_For_R14.1.7) release (November 2026):
+**From the [R14.1.7](https://wiki.trinitydesktop.org/Release_Notes_For_R14.1.7) release (November 2026):**
 
-- **Konsole** — added SGR 58/59 colored underline ([`4ff8e479`](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/commit/4ff8e479a)) and colon-separated CSI/DCS sub-parameters ([`ea0e5434`](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/commit/ea0e54341)), fixed OSC-sequence parsing and multiline scroll-up, and refactored the `Screen` / `Vt102Emulation` classes. This improves compatibility with modern CLI and TUI tools.
-- **Kuickshow** — completed the migration from the discontinued **imlib1 to imlib2** ([`48958b0b`](https://mirror.git.trinitydesktop.org/gitea/TDE/tdegraphics/commit/48958b0b)), reworking image conversion and smooth-resizing, and fixing distortion, color-modifier and image-leak bugs.
-- **Kicker** — added mouse-wheel scrolling with a configurable speed to taskbar ([`d79c9d4b`](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/commit/d79c9d4be)) and keyboard navigation of search results to menu.
+- **Konsole** — added SGR 58/59 colored underline … and refactored the `Screen` / `Vt102Emulation` classes. This improves compatibility with modern CLI and TUI tools.
+- **Kuickshow** — completed the migration from the discontinued **imlib1 to imlib2** (…), reworking image conversion and smooth-resizing, and fixing distortion, color-modifier and image-leak bugs.
+- **Kicker** — added configurable mouse-wheel scrolling to the taskbar (…) and keyboard navigation of search results in the menu.
 - **Kate** — unified cursor-positioning logic and fixed a crash when creating a session with session saving disabled.
 - **tdelibs** — added OpenSSL 4 support and raised the minimum to OpenSSL 1.1, keeping TDE buildable on current distributions.
-- **Konsole (merged for next release)** — DECCOLM 80/132-column support ([`c1e8adc55`](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/commit/c1e8adc55)) and corrected Alt/NUL-byte encoding ([`64d18b4ec`](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/commit/64d18b4ec)).
-- **TQt (merged for next release)** — the alt/meta modifier masks are now recalculated when the keyboard mapping changes ([`b5450de71`](https://mirror.git.trinitydesktop.org/gitea/TDE/tqt/commit/b5450de71)), the real root cause of the modifier bug; this allowed removing a 2014 Konsole workaround.
-- **Twin (merged for next release)** — global shortcuts for switching and moving windows between screens ([`0c914d19e`](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/commit/0c914d19e)).
-- **On going** — working on adding a proper [DEC ANSI state machine](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/issues/777) to Konsole for escape sequence parsing and modernizing its code.
+
+**Merged and waiting for the next release:**
+
+- **Konsole** — DECCOLM 80/132-column support (`c1e8adc55`) and corrected Alt/NUL-byte encoding (`64d18b4ec`).
+- **TQt** — the alt/meta modifier masks are now recalculated when the keyboard mapping changes (`b5450de71`), the real root cause of the modifier bug; this allowed removing a 2014 Konsole workaround.
+- **Twin** — global shortcuts for switching and moving windows between screens (`0c914d19e`).
+
+**In progress:**
+
+- **Konsole** — a proper [DEC ANSI state machine](…/issues/777) for escape sequence parsing, and general modernization of the code.
 
 ## How I work with AI
 

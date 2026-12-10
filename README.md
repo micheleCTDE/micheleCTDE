@@ -22,6 +22,34 @@ I'm one of the core developers and project owners of **TDE**, a fork of the clas
 - Contributing since **October 2013**; almost daily since **May 2018**; today one of the most active developers and reviewers.
 - Public activity: [Gitea / MicheleC](https://mirror.git.trinitydesktop.org/gitea/MicheleC?tab=activity).
 
+## Last 12 months activity (**December 2025 – December 2026**)
+
+I combine hands-on **software development** with project-wide maintenance and **contribution review**, across all 188 TDE organization repositories, 
+
+### Project maintenance
+
+As a project owner and core maintainer, I review, evaluate and integrate contributions from developers across TDE.
+
+During this period:
+- **949 pull requests merged**.
+- **767 pull requests reviewed or provided feedback on**.
+- **53 issues closed**.
+- **120 issues reviewed or provided feedback on**.
+
+These activities involve maintaining code quality, guiding contributors and coordinating development across the TDE organization.
+
+### Software development
+
+Alongside my maintenance responsibilities, I remain actively involved in development:
+
+- **691 commits across 182 repositories**.
+- Contributions to components including Konsole, Kicker, Kate, Kuickshow, TQt and tdelibs.
+- New features, bug fixes, modernization and compatibility improvements across the codebase.
+
+*Statistics cover 9 December 2025 – 9 December 2026. Review and feedback figures may overlap with merged contributions.*
+
+---
+
 ## Side project: Uncrustify
 
 Contributor and co-admin of **[Uncrustify](https://github.com/uncrustify/uncrustify)**, a source-code beautifier for C, C++, C#, Objective-C, D, Java, Pawn and Vala (~3k stars, 600+ forks, used by projects such as Neovim). I contribute as [@micheleCTDE](https://github.com/micheleCTDE) and serve as co-admin under [@micheleCTDEAdmin](https://github.com/micheleCTDEAdmin) — both accounts are mine; the admin account is used only for project administration. I got involved because TDE wants to adopt Uncrustify as its code formatter.

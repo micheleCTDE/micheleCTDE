@@ -20,15 +20,15 @@ I'm one of the core developers and project owners of **TDE**, a fork of the clas
 - **Review and merge other developers' pull requests** across TDE's ~200 repositories — ranging from small renames and cleanups to features and bug fixes.
 - Prepare the **release notes** and run the project's official **Mastodon channel**: [@tde@floss.social](https://floss.social/@tde).
 - Contributing since **October 2013**; almost daily since **May 2018**; today one of the most active developers and reviewers.
-- Public activity: [Gitea / MicheleC](https://mirror.git.trinitydesktop.org/gitea/MicheleC?tab=activity).
 
 ## Last 12 months activity (**December 2025 – December 2026**)
 
-I combine hands-on **software development** with project-wide maintenance and **contribution review**, across all 188 TDE organization repositories, 
+I combine hands-on **software development** with project-wide **contribution review** and maintenance.
+- Public activity profile available on our Forgejo host at: [Gitea / MicheleC](https://mirror.git.trinitydesktop.org/gitea/MicheleC?tab=activity).
 
-### Project maintenance
+#### Project maintenance
 
-As a project owner and core maintainer, I review, evaluate and integrate contributions from developers across TDE.
+As a project owner and core maintainer, I review, evaluate and integrate contributions from developers across TDE. These activities involve maintaining code quality, guiding contributors and coordinating development across the TDE organization.
 
 During this period:
 - **949 pull requests merged**.
@@ -36,15 +36,11 @@ During this period:
 - **53 issues closed**.
 - **120 issues reviewed or provided feedback on**.
 
-These activities involve maintaining code quality, guiding contributors and coordinating development across the TDE organization.
+#### Software development
 
-### Software development
-
-Alongside my maintenance responsibilities, I remain actively involved in development:
+Alongside my maintenance responsibilities, I remain actively involved in development, looking at modernizing code and developing new features:
 
 - **691 commits across 182 repositories**.
-- Contributions to components including Konsole, Kicker, Kate, Kuickshow, TQt and tdelibs.
-- New features, bug fixes, modernization and compatibility improvements across the codebase.
 
 *Statistics cover 9 December 2025 – 9 December 2026. Review and feedback figures may overlap with merged contributions.*
 
